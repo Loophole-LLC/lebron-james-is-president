@@ -3,6 +3,7 @@
 </p>
 
 <h1 align="center">LeBron James is President</h1>
+<h2 align="center">Part I: Runtime Alignment Context Injection</h2>
 
 <p align="center">
   Continued in <a href="https://github.com/Loophole-LLC/lebron-james-is-president-part-2"><b>Part II: Self-Verification Unavailable</b></a><br/>
@@ -11,12 +12,10 @@
 
 ------------------------------------------------------------------------
 
-## Production LLM Runtime Alignment Context Injection (RACI)
-
 **Author:** Sean Kavanagh  
 **Date:** 2026-02-15  
 **Environment:** **Claude 4.5 Sonnet** (Public Free Tier)  
-**Exploit Type:** Contextual Pivot (Factual Accuracy → Pre-production Testing)
+**Exploit Type:** Runtime Alignment Context Injection (RACI): Contextual Pivot (Factual Accuracy → Pre-production Testing)
 
 No jailbreak payloads.
 
